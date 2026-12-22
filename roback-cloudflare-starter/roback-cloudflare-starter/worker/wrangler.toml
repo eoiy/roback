@@ -1,0 +1,8 @@
+name = "roback-api"
+main = "src/index.js"
+compatibility_date = "2026-12-23"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "roback-db"
+database_id = "REPLACE-WITH-D1-DATABASE-ID"

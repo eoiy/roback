@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="roback Roblox account linking demo">
+  <title>roback | Roblox Account Linking</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <nav class="nav"><div class="brand"><span class="mark">r</span> roback</div><span class="tag">ACCOUNT LINKING DEMO</span></nav>
+    <section class="hero">
+      <p class="eyebrow">ROBLOX IDENTITY</p>
+      <h1>Connect your<br><span>Roblox account.</span></h1>
+      <p class="lead">Link your Roblox identity securely with roback using Roblox OAuth 2.0.</p>
+      <div class="panel">
+        <div class="roblox-icon">R</div>
+        <div class="panel-copy"><strong>Roblox account</strong><small>Authorization via Roblox</small></div>
+        <button id="connect" class="primary">Continue with Roblox <span>↗</span></button>
+      </div>
+      <p id="status" class="status" aria-live="polite">You will be redirected to Roblox to review and approve the requested permissions.</p>
+      <section id="result" class="result hidden">
+        <div class="success">✓</div><div><strong>Account connected</strong><p id="profile"></p></div>
+      </section>
+    </section>
+    <footer>roback · OAuth 2.0 account-linking demonstration</footer>
+  </main>
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
